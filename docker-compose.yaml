@@ -4,8 +4,8 @@ services:
     ports: 
       - 8080:8080
     container_name: express-app
-        labels:
-          com.centurylinklabs.watchtower.enable: true
+    labels:
+      com.centurylinklabs.watchtower.enable: true
     
   watchtower:
     image: nickfedor/watchtower
