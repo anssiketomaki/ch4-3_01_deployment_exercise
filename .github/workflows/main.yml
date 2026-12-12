@@ -5,11 +5,11 @@ on:
     branches:
       - main
 
-# updated versions on Dec 2026
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # updated versions on Dec 2026
       - name: Checkout repository
         uses: actions/checkout@v7
 
@@ -25,6 +25,6 @@ jobs:
       - name: Build and push Docker image
         uses: docker/build-push-action@v7
         with:
-            context: .
+            context: ./express-app
             push: true
             tags: ${{ secrets.DOCKER_USERNAME }}/express-app:latest
