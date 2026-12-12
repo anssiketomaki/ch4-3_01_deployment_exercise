@@ -1,11 +1,12 @@
 services:
   express-app:
-    image: anssiketomaki/express-app
+    image: anssiketomaki/express-app:latest
     platform: linux/amd64
     ports: 
       - 8080:8080
     # labels:
     #   - "com.centurylinklabs.watchtower.enable: true"
+    container_name: express-app
     
   watchtower:
     image: nickfedor/watchtower
